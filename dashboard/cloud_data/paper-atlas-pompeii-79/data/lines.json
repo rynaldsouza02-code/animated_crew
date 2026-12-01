@@ -1,0 +1,61 @@
+{
+ "duration": 39.035,
+ "voice": "bm_george",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "In seventy-nine A D, one quiet green mountain buried an entire Roman city.",
+   "start": 0.01,
+   "end": 5.09
+  },
+  {
+   "i": 1,
+   "text": "For centuries, families farmed the fertile slopes of Mount Vesuvius.",
+   "start": 5.37,
+   "end": 9.39
+  },
+  {
+   "i": 2,
+   "text": "Nobody knew the mountain was a sleeping volcano.",
+   "start": 9.69,
+   "end": 12.69
+  },
+  {
+   "i": 3,
+   "text": "Then at noon, the peak exploded, blasting ash twenty miles into the sky.",
+   "start": 12.99,
+   "end": 17.35
+  },
+  {
+   "i": 4,
+   "text": "Midday across the Bay of Naples turned pitch-black as midnight.",
+   "start": 17.73,
+   "end": 21.19
+  },
+  {
+   "i": 5,
+   "text": "Millions of hot pumice stones rained down onto Roman roofs.",
+   "start": 21.71,
+   "end": 25.11
+  },
+  {
+   "i": 6,
+   "text": "In twenty-four hours, Pompeii vanished under twenty feet of volcanic ash.",
+   "start": 25.35,
+   "end": 29.71
+  },
+  {
+   "i": 7,
+   "text": "It froze everything in place, even eighty loaves of bread inside a baker's oven.",
+   "start": 29.69,
+   "end": 34.77
+  },
+  {
+   "i": 8,
+   "text": "For seventeen hundred years, the lost city lay hidden beneath the ground.",
+   "start": 35.07,
+   "end": 38.81
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "title": "How One Mountain Buried A Roman City In 24 Hours",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 1.1,
+  "gap": 0.3,
+  "music": "tension",
+  "sources": [
+    "Britannica & UNESCO, 'Pompeii and Mount Vesuvius' (79 AD eruption on the Bay of Naples buried Pompeii and Herculaneum under metres of ash and pumice in roughly 24 hours; column rose ~20 miles / 33 km)",
+    "Pliny the Younger, Letters to Tacitus (eyewitness account of the umbrella-pine shaped ash cloud, midday darkness, falling pumice stones)",
+    "Archaeological Park of Pompeii (81 carbonised loaves of bread preserved inside the Bakery of Modestus)"
+  ],
+  "lines": [
+    { "text": "In seventy-nine A D, one quiet green mountain buried an entire Roman city.", "caps": "In *79 AD, | one green *mountain | buried *Pompeii." },
+    { "text": "For centuries, families farmed the fertile slopes of Mount Vesuvius.", "caps": "Romans *farmed | the slopes of | Mount *Vesuvius." },
+    { "text": "Nobody knew the mountain was a sleeping volcano.", "caps": "Nobody *knew | it was a | *volcano." },
+    { "text": "Then at noon, the peak exploded, blasting ash twenty miles into the sky.", "caps": "At *noon, | ash shot | *20 miles high." },
+    { "text": "Midday across the Bay of Naples turned pitch-black as midnight.", "caps": "Midday *turned | pitch-black | as *midnight." },
+    { "text": "Millions of hot pumice stones rained down onto Roman roofs.", "caps": "Hot *pumice | rained down | on *roofs." },
+    { "text": "In twenty-four hours, Pompeii vanished under twenty feet of volcanic ash.", "caps": "In *24 hours, | Pompeii vanished | under *20 feet of ash." },
+    { "text": "It froze everything in place, even eighty loaves of bread inside a baker's oven.", "caps": "It *froze | eighty loaves | in a *baker's oven." },
+    { "text": "For seventeen hundred years, the lost city lay hidden beneath the ground.", "caps": "For *1,700 years, | the city | lay *hidden.", "gap": 0.2 }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "What If An Elevator Cable Snaps?",
+  "voice": "am_puck",
+  "speed": 1.0,
+  "lead": 0.35,
+  "outro": 1.0,
+  "gap": 0.26,
+  "music": "bed",
+  "sources": [
+    "Popular Mechanics & MIT Physics, Elevator Freefall Survival (jumping reduces impact speed negligibly and risks striking the ceiling; lying flat on your back spreads impact force across the largest surface area)",
+    "Otis Elevator Company & ASME A17.1 Safety Code (modern traction elevators use multiple independent steel hoist ropes plus overspeed governors and mechanical rail brakes)"
+  ],
+  "lines": [
+    {
+      "text": "What if an elevator cable snaps and you start falling?",
+      "caps": "What if an *elevator | cable *snaps | and you *fall?"
+    },
+    {
+      "text": "Should you jump right before it hits the bottom?",
+      "caps": "Should you *jump | right before *impact?"
+    },
+    {
+      "text": "Total myth! Jumping won't save you.",
+      "caps": "Total *myth! | *Jumping | won't *save you."
+    },
+    {
+      "text": "You'd just slam your head straight into the ceiling.",
+      "caps": "You'd slam your *head | into the *ceiling."
+    },
+    {
+      "text": "Step one: forget jumping, and drop to the floor fast.",
+      "caps": "Step *one: | forget *jumping | drop to the *floor."
+    },
+    {
+      "text": "Step two: lie flat on your back right in the center.",
+      "caps": "Step *two: | lie *flat | in the *center."
+    },
+    {
+      "text": "That spreads the impact evenly across your whole body.",
+      "caps": "Spreads the *impact | across your *body."
+    },
+    {
+      "text": "Step three: shield your head and face with both arms.",
+      "caps": "Step *three: | shield your *head | with your *arms."
+    },
+    {
+      "text": "And here's the good news: modern elevators have multiple steel cables,",
+      "caps": "Good *news: | multiple *steel | *cables,"
+    },
+    {
+      "text": "plus emergency brakes that lock straight onto the rails.",
+      "caps": "emergency *brakes | lock onto the *rails."
+    },
+    {
+      "text": "So even in a drop, you're way safer than you think.",
+      "caps": "You're way *safer | than you *think."
+    }
+  ]
+}

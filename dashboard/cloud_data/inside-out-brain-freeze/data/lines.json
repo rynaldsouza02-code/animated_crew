@@ -1,0 +1,73 @@
+{
+ "duration": 33.332,
+ "voice": "am_michael",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What really happens when you get brain freeze?",
+   "start": 0.01,
+   "end": 2.11
+  },
+  {
+   "i": 1,
+   "text": "You take one huge bite of ice cream and instant pain hits your forehead.",
+   "start": 2.57,
+   "end": 6.65
+  },
+  {
+   "i": 2,
+   "text": "Wait, is your brain actually freezing? Nope, not even close.",
+   "start": 6.81,
+   "end": 9.89
+  },
+  {
+   "i": 3,
+   "text": "The icy cold hits the roof of your mouth,",
+   "start": 10.25,
+   "end": 12.41
+  },
+  {
+   "i": 4,
+   "text": "shocking a major nerve right behind your palate.",
+   "start": 12.55,
+   "end": 15.15
+  },
+  {
+   "i": 5,
+   "text": "To protect your brain, that nerve slams blood vessels shut,",
+   "start": 15.29,
+   "end": 18.43
+  },
+  {
+   "i": 6,
+   "text": "then blasts them wide open with a rush of warm blood.",
+   "start": 18.49,
+   "end": 21.77
+  },
+  {
+   "i": 7,
+   "text": "That sudden pressure triggers a false pain alarm straight to your forehead.",
+   "start": 21.83,
+   "end": 25.71
+  },
+  {
+   "i": 8,
+   "text": "Want to stop it in seconds?",
+   "start": 25.65,
+   "end": 27.07
+  },
+  {
+   "i": 9,
+   "text": "Just press your warm tongue flat against the roof of your mouth.",
+   "start": 27.33,
+   "end": 30.37
+  },
+  {
+   "i": 10,
+   "text": "It warms the nerve right back up, before your next bite.",
+   "start": 30.45,
+   "end": 33.25
+  }
+ ]
+}

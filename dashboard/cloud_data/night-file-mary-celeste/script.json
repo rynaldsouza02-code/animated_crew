@@ -1,0 +1,25 @@
+{
+  "title": "The Ghost Ship Found With Dinner Still On The Table",
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "lead": 0.6,
+  "outro": 1.4,
+  "gap": 0.42,
+  "music": "tension",
+  "sources": [
+    "Smithsonian Magazine, 'What Happened to the Mary Celeste?': Dec 4, 1872, spotted drifting in the Atlantic Ocean by the Dei Gratia; 10 people aboard (Capt. Benjamin Briggs, wife, daughter, 7 crew); 6 months of food and water untouched; pipes and boots left in cabins; last log entry Nov 25, 1872; only the single lifeboat missing",
+    "History.com, 'What Happened to the Mary Celeste?'"
+  ],
+  "lines": [
+    { "text": "December fourth, eighteen seventy-two.", "caps": "*December 4, | *1872." },
+    { "text": "A ship is spotted drifting across the Atlantic, under full sail.", "caps": "A *ship drifts | under full *sail." },
+    { "text": "The Mary Celeste. Nobody is at the wheel.", "caps": "The Mary *Celeste. | *Nobody at the wheel." },
+    { "text": "When sailors board, the ship is completely silent.", "caps": "The *ship | is completely *silent." },
+    { "text": "Six months of food and water sit untouched.", "caps": "Six *months of food | sit *untouched." },
+    { "text": "The crew's pipes and boots are still in their cabins.", "caps": "*Pipes and boots | still in *cabins." },
+    { "text": "The captain's log ends abruptly, ten days earlier.", "caps": "The *log ends | ten days *earlier." },
+    { "text": "Only one thing is missing. The single lifeboat.", "caps": "Only *one thing missing. | The single *lifeboat." },
+    { "text": "Ten people vanished into the open ocean.", "caps": "Ten *people | vanished into *ocean." },
+    { "text": "No storm, no wreckage, and no trace was ever found.", "caps": "No *wreckage. | No *trace | ever *found.", "gap": 0.3 }
+  ]
+}

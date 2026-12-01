@@ -1,0 +1,73 @@
+{
+ "duration": 29.287,
+ "voice": "am_puck",
+ "speed": 1.0,
+ "lines": [
+  {
+   "i": 0,
+   "text": "What if an elevator cable snaps and you start falling?",
+   "start": 0.01,
+   "end": 2.57
+  },
+  {
+   "i": 1,
+   "text": "Should you jump right before it hits the bottom?",
+   "start": 2.81,
+   "end": 4.71
+  },
+  {
+   "i": 2,
+   "text": "Total myth! Jumping won't save you.",
+   "start": 5.01,
+   "end": 6.53
+  },
+  {
+   "i": 3,
+   "text": "You'd just slam your head straight into the ceiling.",
+   "start": 6.47,
+   "end": 8.55
+  },
+  {
+   "i": 4,
+   "text": "Step one: forget jumping, and drop to the floor fast.",
+   "start": 8.91,
+   "end": 11.35
+  },
+  {
+   "i": 5,
+   "text": "Step two: lie flat on your back right in the center.",
+   "start": 11.73,
+   "end": 13.91
+  },
+  {
+   "i": 6,
+   "text": "That spreads the impact evenly across your whole body.",
+   "start": 14.09,
+   "end": 16.71
+  },
+  {
+   "i": 7,
+   "text": "Step three: shield your head and face with both arms.",
+   "start": 17.05,
+   "end": 19.29
+  },
+  {
+   "i": 8,
+   "text": "And here's the good news: modern elevators have multiple steel cables,",
+   "start": 19.61,
+   "end": 23.51
+  },
+  {
+   "i": 9,
+   "text": "plus emergency brakes that lock straight onto the rails.",
+   "start": 23.63,
+   "end": 26.51
+  },
+  {
+   "i": 10,
+   "text": "So even in a drop, you're way safer than you think.",
+   "start": 26.87,
+   "end": 29.11
+  }
+ ]
+}

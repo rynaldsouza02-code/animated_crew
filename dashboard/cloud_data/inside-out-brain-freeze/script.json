@@ -1,0 +1,59 @@
+{
+  "title": "What REALLY Happens When You Get Brain Freeze?",
+  "voice": "am_michael",
+  "speed": 1.0,
+  "lead": 0.4,
+  "outro": 0.9,
+  "gap": 0.25,
+  "music": "bed",
+  "sources": [
+    "Mayo Clinic, 'Brain freeze (Ice cream headaches)' (rapid cooling and rewarming of capillaries in the roof of the mouth triggers trigeminal nerve pain)",
+    "Johns Hopkins Medicine & Wake Forest School of Medicine, 'Sphenopalatine ganglioneuralgia' (sudden vasoconstriction followed by rapid vasodilation of the anterior cerebral artery)"
+  ],
+  "lines": [
+    {
+      "text": "What really happens when you get brain freeze?",
+      "caps": "WHAT *REALLY | HAPPENS IN | *BRAIN FREEZE?"
+    },
+    {
+      "text": "You take one huge bite of ice cream and instant pain hits your forehead.",
+      "caps": "ONE HUGE *BITE | OF *ICE CREAM | INSTANT *PAIN"
+    },
+    {
+      "text": "Wait, is your brain actually freezing? Nope, not even close.",
+      "caps": "*BRAIN FREEZING? | *NOPE | NOT EVEN *CLOSE"
+    },
+    {
+      "text": "The icy cold hits the roof of your mouth,",
+      "caps": "ICY *COLD | HITS THE *ROOF | OF YOUR *MOUTH"
+    },
+    {
+      "text": "shocking a major nerve right behind your palate.",
+      "caps": "*SHOCKING A | MAJOR *NERVE | BEHIND YOUR *PALATE"
+    },
+    {
+      "text": "To protect your brain, that nerve slams blood vessels shut,",
+      "caps": "TO *PROTECT | IT *SLAMS | VESSELS *SHUT"
+    },
+    {
+      "text": "then blasts them wide open with a rush of warm blood.",
+      "caps": "THEN *BLASTS | THEM *OPEN | WITH WARM *BLOOD"
+    },
+    {
+      "text": "That sudden pressure triggers a false pain alarm straight to your forehead.",
+      "caps": "*FALSE PAIN | *ALARM | IN YOUR *FOREHEAD"
+    },
+    {
+      "text": "Want to stop it in seconds?",
+      "caps": "STOP IT IN | *SECONDS?"
+    },
+    {
+      "text": "Just press your warm tongue flat against the roof of your mouth.",
+      "caps": "PRESS YOUR *WARM | *TONGUE UP | ON YOUR *ROOF"
+    },
+    {
+      "text": "It warms the nerve right back up, before your next bite.",
+      "caps": "WARMS THE *NERVE | BEFORE YOUR | NEXT *BITE"
+    }
+  ]
+}
