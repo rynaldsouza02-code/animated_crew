@@ -1,0 +1,73 @@
+{
+ "duration": 33.647,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "Seconds after entering zero gravity, two liters rush upward.",
+   "start": 0.01,
+   "end": 3.43
+  },
+  {
+   "i": 1,
+   "text": "Blood drains from your legs straight into your skull.",
+   "start": 3.61,
+   "end": 5.69
+  },
+  {
+   "i": 2,
+   "text": "Your face swells puffy while your legs turn skinny.",
+   "start": 5.89,
+   "end": 8.25
+  },
+  {
+   "i": 3,
+   "text": "Your brain thinks you are overhydrated and dumps water.",
+   "start": 8.39,
+   "end": 11.35
+  },
+  {
+   "i": 4,
+   "text": "Blood volume drops by fifteen percent within two days.",
+   "start": 11.53,
+   "end": 14.47
+  },
+  {
+   "i": 5,
+   "text": "Without weight crushing your spine, spinal discs slowly expand.",
+   "start": 14.65,
+   "end": 18.01
+  },
+  {
+   "i": 6,
+   "text": "You actually grow two inches taller, triggering brutal backaches.",
+   "start": 18.21,
+   "end": 21.684
+  },
+  {
+   "i": 7,
+   "text": "With no resistance, your heart shrinks into a sphere.",
+   "start": 21.71,
+   "end": 24.29
+  },
+  {
+   "i": 8,
+   "text": "Every single month, your bones lose over one percent.",
+   "start": 24.47,
+   "end": 27.201
+  },
+  {
+   "i": 9,
+   "text": "Returning to Earth makes standing feel like crushing gravity.",
+   "start": 27.19,
+   "end": 30.31
+  },
+  {
+   "i": 10,
+   "text": "And all that chaos starts the moment gravity vanishes...",
+   "start": 30.41,
+   "end": 33.37
+  }
+ ]
+}

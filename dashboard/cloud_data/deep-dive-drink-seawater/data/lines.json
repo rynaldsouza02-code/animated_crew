@@ -1,0 +1,73 @@
+{
+ "duration": 33.783,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You gulp icy ocean water, yet instantly grow thirstier.",
+   "start": 0.01,
+   "end": 3.39
+  },
+  {
+   "i": 1,
+   "text": "Ocean water packs three point five percent pure salt.",
+   "start": 3.51,
+   "end": 6.29
+  },
+  {
+   "i": 2,
+   "text": "That is nearly four times saltier than human blood.",
+   "start": 6.45,
+   "end": 8.97
+  },
+  {
+   "i": 3,
+   "text": "Salt floods your stomach and rushes straight into vessels.",
+   "start": 9.09,
+   "end": 11.65
+  },
+  {
+   "i": 4,
+   "text": "Your red blood cells panic as osmosis pulls water.",
+   "start": 11.81,
+   "end": 14.61
+  },
+  {
+   "i": 5,
+   "text": "Healthy cells shrivel like raisins inside your own arteries.",
+   "start": 14.99,
+   "end": 17.97
+  },
+  {
+   "i": 6,
+   "text": "Your kidneys try flushing out the extra sodium fast.",
+   "start": 18.17,
+   "end": 20.97
+  },
+  {
+   "i": 7,
+   "text": "Human kidneys can only make urine two percent salty.",
+   "start": 21.17,
+   "end": 24.21
+  },
+  {
+   "i": 8,
+   "text": "To dump one cup, your body sacrifices one more.",
+   "start": 24.31,
+   "end": 27.03
+  },
+  {
+   "i": 9,
+   "text": "Your brain literally shrinks inside your skull until delirium.",
+   "start": 27.11,
+   "end": 30.33
+  },
+  {
+   "i": 10,
+   "text": "Which explains why every desperate sip only kills faster...",
+   "start": 30.43,
+   "end": 33.59
+  }
+ ]
+}

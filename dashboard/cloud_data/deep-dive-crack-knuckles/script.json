@@ -1,0 +1,27 @@
+{
+  "title": "What REALLY Happens When You Crack Your Knuckles?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lead": 0.05,
+  "outro": 0.05,
+  "gap": 0.08,
+  "music": "tension",
+  "sources": [
+    "Kawchuk et al., PLOS ONE (2015): real-time MRI proves knuckle cracking sound comes from rapid gas cavity formation (tribonucleation) in <310 ms",
+    "Chandran Suja & Barakat, Scientific Reports (2018): mathematical model shows partial cavitation bubble collapse produces the crisp crack",
+    "Dr. Donald Unger (2009 Ig Nobel Prize) & J Am Board Fam Med: 60-year single-hand trial and clinical studies show no osteoarthritis link"
+  ],
+  "lines": [
+    { "text": "You pull your finger, and suddenly your joint explodes inside.", "caps": "You pull your finger | and suddenly your | joint *explodes inside" },
+    { "text": "That loud pop is not your bones grinding together.", "caps": "That loud *pop | is not your | bones *grinding together" },
+    { "text": "When you stretch a knuckle, the joint capsule expands.", "caps": "When you stretch | a *knuckle the | joint capsule *expands" },
+    { "text": "Pressure drops fast, sucking dissolved gas out of fluid.", "caps": "Pressure drops *fast | sucking dissolved *gas | out of fluid" },
+    { "text": "A gas cavity snaps open in three hundred milliseconds.", "caps": "A gas *cavity | snaps *open in | three hundred *milliseconds" },
+    { "text": "Then the bubble violently collapses, creating that sharp crack.", "caps": "Then the *bubble | violently *collapses | creating that sharp *crack" },
+    { "text": "You cannot crack it again for twenty whole minutes.", "caps": "You *cannot crack | it again for | *twenty whole minutes" },
+    { "text": "The trapped gas needs time to slowly dissolve back.", "caps": "The trapped *gas | needs time to | slowly *dissolve back" },
+    { "text": "One doctor cracked only his left hand for sixty years.", "caps": "One doctor *cracked | only his *left | hand for *sixty years" },
+    { "text": "Zero arthritis formed in either hand when tested later.", "caps": "Zero *arthritis formed | in either *hand | when tested later" },
+    { "text": "So every single time you bend a stiff finger...", "caps": "So every *single | time you bend | a stiff *finger" }
+  ]
+}

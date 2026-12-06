@@ -314,9 +314,27 @@ def _read_json(path: Path, default: Any = None) -> Any:
 
 def _write_json_atomic(path: Path, data: Any) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
+    payload = json.dumps(data, indent=2, ensure_ascii=False)
     tmp = path.with_suffix(path.suffix + f".{uuid.uuid4().hex[:6]}.tmp")
-    tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
-    tmp.replace(path)
+    tmp.write_text(payload, encoding="utf-8")
+    try:
+        for attempt in range(15):
+            try:
+                tmp.replace(path)
+                return
+            except PermissionError:
+                if attempt < 14:
+                    time.sleep(0.03 * (attempt + 1))
+                else:
+                    # Fallback if an external Windows handle blocks atomic rename
+                    path.write_text(payload, encoding="utf-8")
+                    return
+    finally:
+        if tmp.exists():
+            try:
+                tmp.unlink()
+            except OSError:
+                pass
 
 
 def _wav_duration(path: Path) -> Optional[float]:
@@ -2643,16 +2661,18 @@ def _is_job_cancelled(job_id: Optional[str]) -> bool:
 def _verify_staged_url_sync(url: str) -> Tuple[bool, str]:
     if not url or not url.startswith("http"):
         return False, "Invalid staged URL"
+    last_err = "Verification failed"
     try:
         res = subprocess.run(
             [
                 "curl.exe",
-                "-4",
                 "-sSL",
                 "-r",
                 "0-31",
+                "--connect-timeout",
+                "12",
                 "--max-time",
-                "20",
+                "25",
                 "-A",
                 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0",
                 "-o",
@@ -2663,7 +2683,7 @@ def _verify_staged_url_sync(url: str) -> Tuple[bool, str]:
             ],
             capture_output=True,
             text=True,
-            timeout=25,
+            timeout=30,
             creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
         )
         parts = (res.stdout or "").strip().split(None, 1)
@@ -2671,13 +2691,23 @@ def _verify_staged_url_sync(url: str) -> Tuple[bool, str]:
         ctype = (parts[1] if len(parts) > 1 else "").lower()
         if code in (200, 206) and "text/html" not in ctype:
             return True, f"HTTP {code}"
-        head = requests.head(url, timeout=15, allow_redirects=True)
+        last_err = f"HTTP {code} ({ctype or 'unknown'})"
+    except Exception as exc:
+        last_err = str(exc)
+
+    try:
+        head = requests.head(
+            url,
+            timeout=15,
+            allow_redirects=True,
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/126.0.0.0"},
+        )
         h_ct = (head.headers.get("content-type") or "").lower()
         if head.status_code < 400 and "text/html" not in h_ct:
             return True, f"HTTP {head.status_code}"
-        return False, f"HTTP {code or head.status_code} ({ctype or h_ct or 'unknown'})"
+        return False, f"HTTP {head.status_code} ({h_ct or 'unknown'})"
     except Exception as exc:
-        return False, str(exc)
+        return False, f"{last_err}; HEAD fallback failed: {exc}"
 
 
 def _scan_transcript_for_upload(conv_id: str) -> Dict[str, Any]:

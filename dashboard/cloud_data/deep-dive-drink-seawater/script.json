@@ -1,0 +1,27 @@
+{
+  "title": "What REALLY Happens If You Only Drink Saltwater?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lead": 0.05,
+  "outro": 0.05,
+  "gap": 0.08,
+  "music": "tension",
+  "sources": [
+    "NOAA National Ocean Service: ocean water averages ~3.5% salinity, nearly four times saltier than human blood (~0.9%)",
+    "NOAA & StatPearls Renal Physiology: human kidneys max out at ~2% urine salinity, costing ~1.5 L of water per liter of seawater",
+    "Clinical Hypernatremia Guidelines: osmotic dehydration shrinks cells and brain tissue, causing delirium and organ failure"
+  ],
+  "lines": [
+    { "text": "You gulp icy ocean water, yet instantly grow thirstier.", "caps": "You *gulp icy | ocean water yet | instantly grow *thirstier" },
+    { "text": "Ocean water packs three point five percent pure salt.", "caps": "Ocean water *packs | three point five | percent *pure salt" },
+    { "text": "That is nearly four times saltier than human blood.", "caps": "That is *nearly | four times *saltier | than human *blood" },
+    { "text": "Salt floods your stomach and rushes straight into vessels.", "caps": "*Salt floods your | stomach and *rushes | straight into *vessels" },
+    { "text": "Your red blood cells panic as osmosis pulls water.", "caps": "Your red blood | *cells panic as | *osmosis pulls water" },
+    { "text": "Healthy cells shrivel like raisins inside your own arteries.", "caps": "Healthy cells *shrivel | like *raisins inside | your own *arteries" },
+    { "text": "Your kidneys try flushing out the extra sodium fast.", "caps": "Your *kidneys try | flushing out the | extra *sodium fast" },
+    { "text": "Human kidneys can only make urine two percent salty.", "caps": "Human *kidneys can | only make *urine | two percent *salty" },
+    { "text": "To dump one cup, your body sacrifices one more.", "caps": "To dump *one | cup your body | sacrifices *one more" },
+    { "text": "Your brain literally shrinks inside your skull until delirium.", "caps": "Your *brain literally | *shrinks inside your | skull until *delirium" },
+    { "text": "Which explains why every desperate sip only kills faster...", "caps": "Which *explains why | every desperate *sip | only *kills faster" }
+  ]
+}

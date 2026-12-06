@@ -1,0 +1,73 @@
+{
+ "duration": 32.67,
+ "voice": "am_michael",
+ "speed": 1.1,
+ "lines": [
+  {
+   "i": 0,
+   "text": "You pull your finger, and suddenly your joint explodes inside.",
+   "start": 0.01,
+   "end": 3.11
+  },
+  {
+   "i": 1,
+   "text": "That loud pop is not your bones grinding together.",
+   "start": 3.23,
+   "end": 5.97
+  },
+  {
+   "i": 2,
+   "text": "When you stretch a knuckle, the joint capsule expands.",
+   "start": 6.13,
+   "end": 8.69
+  },
+  {
+   "i": 3,
+   "text": "Pressure drops fast, sucking dissolved gas out of fluid.",
+   "start": 8.97,
+   "end": 11.93
+  },
+  {
+   "i": 4,
+   "text": "A gas cavity snaps open in three hundred milliseconds.",
+   "start": 12.05,
+   "end": 15.03
+  },
+  {
+   "i": 5,
+   "text": "Then the bubble violently collapses, creating that sharp crack.",
+   "start": 14.97,
+   "end": 18.21
+  },
+  {
+   "i": 6,
+   "text": "You cannot crack it again for twenty whole minutes.",
+   "start": 18.31,
+   "end": 20.55
+  },
+  {
+   "i": 7,
+   "text": "The trapped gas needs time to slowly dissolve back.",
+   "start": 20.79,
+   "end": 23.53
+  },
+  {
+   "i": 8,
+   "text": "One doctor cracked only his left hand for sixty years.",
+   "start": 23.63,
+   "end": 26.63
+  },
+  {
+   "i": 9,
+   "text": "Zero arthritis formed in either hand when tested later.",
+   "start": 26.61,
+   "end": 30.05
+  },
+  {
+   "i": 10,
+   "text": "So every single time you bend a stiff finger...",
+   "start": 30.03,
+   "end": 32.49
+  }
+ ]
+}

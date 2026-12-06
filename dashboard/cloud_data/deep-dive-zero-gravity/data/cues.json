@@ -1,0 +1,110 @@
+{
+ "duration": 33.647,
+ "cues": [
+  {
+   "t": 0.15,
+   "type": "whoosh"
+  },
+  {
+   "t": 2.22,
+   "type": "slide",
+   "dur": 1.31,
+   "gain": 0.45
+  },
+  {
+   "t": 3.53,
+   "type": "whoosh"
+  },
+  {
+   "t": 3.68,
+   "type": "bubbles",
+   "dur": 2.13,
+   "gain": 0.4
+  },
+  {
+   "t": 5.81,
+   "type": "whoosh"
+  },
+  {
+   "t": 6.01,
+   "type": "pop",
+   "gain": 0.55
+  },
+  {
+   "t": 8.31,
+   "type": "whoosh"
+  },
+  {
+   "t": 8.46,
+   "type": "alarm",
+   "dur": 1.1,
+   "gain": 0.35
+  },
+  {
+   "t": 11.45,
+   "type": "whoosh"
+  },
+  {
+   "t": 11.6,
+   "type": "slide",
+   "dur": 2.970000000000001,
+   "gain": 0.3
+  },
+  {
+   "t": 14.57,
+   "type": "whoosh"
+  },
+  {
+   "t": 14.77,
+   "type": "slide",
+   "dur": 3.360000000000002,
+   "gain": 0.3
+  },
+  {
+   "t": 18.13,
+   "type": "whoosh"
+  },
+  {
+   "t": 18.33,
+   "type": "alarm",
+   "dur": 1.2,
+   "gain": 0.4
+  },
+  {
+   "t": 21.63,
+   "type": "whoosh"
+  },
+  {
+   "t": 21.78,
+   "type": "heartbeat",
+   "gain": 0.7
+  },
+  {
+   "t": 22.53,
+   "type": "heartbeat",
+   "gain": 0.55
+  },
+  {
+   "t": 24.39,
+   "type": "whoosh"
+  },
+  {
+   "t": 24.59,
+   "type": "thud",
+   "gain": 0.5
+  },
+  {
+   "t": 27.11,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.31,
+   "type": "slam",
+   "gain": 0.85
+  },
+  {
+   "t": 30.33,
+   "type": "whoosh"
+  }
+ ]
+}

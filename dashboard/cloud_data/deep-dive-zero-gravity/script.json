@@ -1,0 +1,27 @@
+{
+  "title": "What Happens To Your Body In Zero Gravity?",
+  "voice": "am_michael",
+  "speed": 1.1,
+  "lead": 0.05,
+  "outro": 0.05,
+  "gap": 0.08,
+  "music": "tension",
+  "sources": [
+    "NASA Human Research Program: ~2 liters of fluid shift upward toward the head, reducing plasma volume by 10-15% within days",
+    "NASA Spinal Decompression Studies: astronauts grow ~2 inches taller in microgravity as intervertebral discs expand",
+    "NASA & JAMA Cardiology: heart shifts toward a spherical shape and bones lose ~1-1.5% mineral density per month"
+  ],
+  "lines": [
+    { "text": "Seconds after entering zero gravity, two liters rush upward.", "caps": "Seconds after entering | *zero gravity | two liters *rush upward" },
+    { "text": "Blood drains from your legs straight into your skull.", "caps": "*Blood drains from | your legs straight | into your *skull" },
+    { "text": "Your face swells puffy while your legs turn skinny.", "caps": "Your face *swells | puffy while your | legs turn *skinny" },
+    { "text": "Your brain thinks you are overhydrated and dumps water.", "caps": "Your *brain thinks | you are *overhydrated | and dumps *water" },
+    { "text": "Blood volume drops by fifteen percent within two days.", "caps": "Blood *volume drops | by *fifteen percent | within two days" },
+    { "text": "Without weight crushing your spine, spinal discs slowly expand.", "caps": "Without *weight crushing | your spine spinal | discs slowly *expand" },
+    { "text": "You actually grow two inches taller, triggering brutal backaches.", "caps": "You actually *grow | two inches *taller | triggering brutal *backaches" },
+    { "text": "With no resistance, your heart shrinks into a sphere.", "caps": "With no *resistance | your *heart shrinks | into a *sphere" },
+    { "text": "Every single month, your bones lose over one percent.", "caps": "Every *single month | your *bones lose | over one *percent" },
+    { "text": "Returning to Earth makes standing feel like crushing gravity.", "caps": "Returning to *Earth | makes standing feel | like *crushing gravity" },
+    { "text": "And all that chaos starts the moment gravity vanishes...", "caps": "And all that | *chaos starts the | moment *gravity vanishes" }
+  ]
+}
