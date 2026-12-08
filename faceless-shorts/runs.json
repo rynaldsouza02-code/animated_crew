@@ -1324,10 +1324,15 @@
       "rendered_size_mb": 20.99,
       "rendered_duration_sec": 32.67,
       "mp4_ready_snapshot": true,
-      "notes": "Published live on Animated_Crew channel as l6VYsSOoa3M.",
-      "published_at": "2026-12-08T22:13:21+05:30",
-      "youtube_id": "l6VYsSOoa3M",
-      "youtube_url": "https://www.youtube.com/watch?v=l6VYsSOoa3M"
+      "notes": "Published autonomously via daily queue runner (Video ID: MTXoF2wx3hs).",
+      "published_at": "2026-12-08T22:15:32+05:30",
+      "youtube_id": "MTXoF2wx3hs",
+      "youtube_url": "https://www.youtube.com/watch?v=MTXoF2wx3hs",
+      "zapier_upload_id": "MTXoF2wx3hs",
+      "youtube": {
+        "video_id": "MTXoF2wx3hs",
+        "url": "https://www.youtube.com/watch?v=MTXoF2wx3hs"
+      }
     },
     {
       "slug": "deep-dive-drink-seawater",
@@ -1378,9 +1383,9 @@
       "voice": "am_michael",
       "music": "tension",
       "created_at": "2026-12-02T22:09:37+05:30",
-      "status": "queued",
-      "stage": "ready_in_queue",
-      "queue_order": 9,
+      "status": "published",
+      "stage": "completed",
+      "queue_order": null,
       "video_file": "renders/deep-dive-zero-gravity.mp4",
       "rendered_mp4_name": "deep-dive-zero-gravity.mp4",
       "youtube_title": "What Happens To Your Body In Zero Gravity? 🚀 ⚠️ #Shorts",
@@ -1403,10 +1408,10 @@
       "rendered_size_mb": 28.62,
       "rendered_duration_sec": 33.65,
       "mp4_ready_snapshot": true,
-      "notes": "Queued #9: Held in queue for future daily auto-upload.",
-      "published_at": null,
-      "youtube_id": null,
-      "youtube_url": null
+      "notes": "Published live on Animated_Crew channel as DpOSfEj6d2Y.",
+      "published_at": "2026-12-08T22:46:36+05:30",
+      "youtube_id": "DpOSfEj6d2Y",
+      "youtube_url": "https://www.youtube.com/watch?v=DpOSfEj6d2Y"
     }
   ]
 }
