@@ -238,6 +238,44 @@ def upload_to_catbox(filepath: str, size_mb: float) -> Optional[str]:
     return None
 
 
+def upload_to_tmpfiles(filepath: str, size_mb: float) -> Optional[str]:
+    if size_mb > 95.0:
+        _emit_err(f"Skipping tmpfiles.org ({size_mb:.1f} MB > 95 MB host limit)")
+        return None
+    _emit_err("HOST:tmpfiles.org")
+    try:
+        rc, out, err = _run_curl_upload(
+            ["-F", f"file=@{filepath}", "https://tmpfiles.org/api/v1/upload"],
+            timeout_sec=360,
+        )
+        if rc != 0:
+            _emit_err(f"tmpfiles.org failed (exit {rc}): {err or out[:200]}")
+            return None
+        data = json.loads(out)
+        page_url = str((data.get("data") or {}).get("url") or "").strip()
+        if not page_url.startswith("http"):
+            return None
+        curl = _find_curl()
+        page_res = subprocess.run(
+            [curl, "-sS", "--max-time", "20", "-A", BROWSER_UA, page_url],
+            capture_output=True,
+            text=True,
+            timeout=25,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        )
+        m = re.search(r'href="(https://tmpfiles\.org/dl/[^"]+)"', page_res.stdout or "")
+        if m:
+            dl_url = m.group(1).strip()
+            if _verify_direct_url(dl_url):
+                return dl_url
+            _emit_err(f"tmpfiles.org URL failed binary check: {dl_url}")
+        else:
+            _emit_err(f"tmpfiles.org direct link not found on {page_url}")
+    except Exception as exc:
+        _emit_err(f"tmpfiles.org error: {exc}")
+    return None
+
+
 def upload_to_x0at(filepath: str, size_mb: float) -> Optional[str]:
     if size_mb > 480.0:
         _emit_err(f"Skipping x0.at ({size_mb:.1f} MB > 480 MB host limit)")
@@ -301,7 +339,7 @@ if __name__ == "__main__":
 
     safe_path, temp_copy = _safe_curl_upload_path(str(target_path))
     try:
-        for fn in (upload_to_uguu, upload_to_catbox, upload_to_x0at, upload_to_litterbox):
+        for fn in (upload_to_tmpfiles, upload_to_uguu, upload_to_catbox, upload_to_x0at, upload_to_litterbox):
             staged = fn(safe_path, size_mb)
             if staged:
                 print(staged, flush=True)
@@ -313,5 +351,5 @@ if __name__ == "__main__":
             except Exception:
                 pass
 
-    _emit_err("All direct MP4 staging hosts (uguu.se, catbox.moe, x0.at, litterbox) failed.")
+    _emit_err("All direct MP4 staging hosts (tmpfiles.org, uguu.se, catbox.moe, x0.at, litterbox) failed.")
     sys.exit(2)
